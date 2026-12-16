@@ -5,11 +5,12 @@
 
 window.PORTFOLIO_CONFIG = {
   brandName: "GERALD SALUNGA",
-  email: "geraldsalunga.dev@gmail.com",
-  location: "Philippines (UTC+8)",
+  email: "geraldsalungacastro@gmail.com",
+  phone: "09944157749",
+  location: "Angeles City, Philippines (UTC+8)",
   copyrightYear: "2026",
   socials: {
-    linkedin: "https://www.linkedin.com/",
+    linkedin: "https://www.linkedin.com/in/gerald-salunga-399648314",
     github: "https://github.com/gieeex",
     x: "https://x.com/",
     instagram: "https://www.instagram.com/",
