@@ -2,12 +2,92 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Redirecting...</title>
-    <meta http-equiv="refresh" content="0; url=index.html#certifications" />
-    <link rel="canonical" href="index.html#certifications" />
-    <script>location.replace("index.html#certifications");</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Education &amp; Certifications — Gerald Salunga</title>
+    <meta
+      name="description"
+      content="Education and certifications of Gerald Salunga — BS Computer Science at City College of Angeles and ICT Animation at Systems Plus College Foundation."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script src="assets/js/components.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
   </head>
-  <body style="background:#0a0a0a;color:#fff;font-family:sans-serif">
-    <p>Redirecting to <a href="index.html#certifications" style="color:#d3e97a">index.html#certifications</a></p>
+  <body data-page="certifications">
+    <header id="site-header"></header>
+
+    <main>
+      <section id="certifications" class="section page-section" data-filter-scope>
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-index">04</span>
+            <h2 class="display-lg">EDUCATION &amp; CERTIFICATIONS</h2>
+            <p class="body-text" style="max-width: 600px">
+              Academic qualifications from City College of Angeles and Systems Plus College Foundation, plus space for upcoming technical certifications.
+            </p>
+          </div>
+
+          <div class="filter-bar reveal" role="group" aria-label="Filter education and certifications">
+            <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="education">Education</button>
+            <button type="button" class="filter-btn" data-filter="cert">Certifications</button>
+          </div>
+
+          <div class="cards-grid-3">
+            <article class="cert-card reveal" data-category="education">
+              <div class="cert-badge-row">
+                <span class="cert-issuer-tag">Bachelor's Degree</span>
+                <span class="meta-mono">Expected 2027</span>
+              </div>
+              <h3 style="font-size: 1.25rem">BS in Computer Science</h3>
+              <p class="body-text">
+                Fourth-year student focusing on web development, database management (MySQL), data analytics, and IT systems.
+              </p>
+              <div class="project-meta-list">
+                <div class="project-meta-row"><span>Institution</span><span>City College of Angeles</span></div>
+                <div class="project-meta-row"><span>Status</span><span>4th Year &middot; OJT Applicant</span></div>
+              </div>
+            </article>
+
+            <article class="cert-card reveal" data-category="education">
+              <div class="cert-badge-row">
+                <span class="cert-issuer-tag">Senior High School</span>
+                <span class="meta-mono">Graduated 2023</span>
+              </div>
+              <h3 style="font-size: 1.25rem">TVL Track — ICT Strand (Animation)</h3>
+              <p class="body-text">
+                Completed technical-vocational ICT training specializing in digital animation, multimedia fundamentals, and visual design.
+              </p>
+              <div class="project-meta-list">
+                <div class="project-meta-row"><span>Institution</span><span>Systems Plus College Foundation</span></div>
+                <div class="project-meta-row"><span>Campus</span><span>Miranda Extension</span></div>
+              </div>
+            </article>
+
+            <article class="cert-card reveal" data-category="cert">
+              <div class="cert-badge-row">
+                <span class="cert-issuer-tag">Certification Slot</span>
+                <span class="meta-mono">Add Date</span>
+              </div>
+              <h3 style="font-size: 1.25rem">IT Support / Web Certificates</h3>
+              <p class="body-text">
+                Ready for your TESDA NC II, Cisco/Google IT Support, or web development seminar certificates whenever you'd like to add them.
+              </p>
+              <div class="project-meta-list">
+                <div class="project-meta-row"><span>Issuer</span><span>Add Issuer</span></div>
+                <div class="project-meta-row"><span>Credential ID</span><span>Add ID</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
   </body>
 </html>

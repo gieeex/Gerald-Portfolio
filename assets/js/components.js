@@ -36,13 +36,14 @@ window.SOCIAL_ICONS = {
 (function renderSharedChrome() {
   const config = window.PORTFOLIO_CONFIG;
   const activePage = document.body.dataset.page || "home";
+  const resolveHref = (item) => (activePage === "home" ? item.href : `index.html${item.href}`);
 
   const headerMount = document.getElementById("site-header");
   if (headerMount) {
     const desktopLinks = config.navItems
       .map(
         (item) =>
-          `<a class="nav-link${item.id === activePage ? " is-active" : ""}" data-nav="${item.id}" href="${item.href}"${
+          `<a class="nav-link${item.id === activePage ? " is-active" : ""}" data-nav="${item.id}" href="${resolveHref(item)}"${
             item.id === activePage ? ' aria-current="page"' : ""
           }>${item.label}</a>`
       )
@@ -51,7 +52,7 @@ window.SOCIAL_ICONS = {
     const mobileLinks = config.navItems
       .map(
         (item) =>
-          `<a class="mobile-nav-link${item.id === activePage ? " is-active" : ""}" data-nav="${item.id}" href="${item.href}">
+          `<a class="mobile-nav-link${item.id === activePage ? " is-active" : ""}" data-nav="${item.id}" href="${resolveHref(item)}">
             <span>${item.label}</span>
             <span aria-hidden="true">&rarr;</span>
           </a>`
@@ -61,7 +62,7 @@ window.SOCIAL_ICONS = {
     headerMount.className = "site-header";
     headerMount.innerHTML = `
       <div class="container header-inner">
-        <a class="brand-mark" href="#home" aria-label="${config.brandName} Home">
+        <a class="brand-mark" href="${activePage === "home" ? "#home" : "index.html"}" aria-label="${config.brandName} Home">
           <span class="brand-mark-dot" aria-hidden="true"></span>
           <span>${config.brandName}</span>
         </a>
@@ -85,7 +86,7 @@ window.SOCIAL_ICONS = {
   const footerMount = document.getElementById("site-footer");
   if (footerMount) {
     const quickLinks = config.navItems
-      .map((item) => `<a href="${item.href}">${item.label}</a>`)
+      .map((item) => `<a href="${resolveHref(item)}">${item.label}</a>`)
       .join("");
 
     const socialButtons = Object.entries(config.socials)

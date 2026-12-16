@@ -3,8 +3,9 @@
  * project detail modal, copy email button, and validated contact form feedback.
  */
 
-document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", async () => {
   initMobileMenu();
+  await loadDistributedSections();
   initScrollSpy();
   initScrollExtras();
   initScrollReveal();
@@ -13,6 +14,36 @@ document.addEventListener("DOMContentLoaded", () => {
   initCopyEmail();
   initContactForm();
 });
+
+/**
+ * Fetches each dedicated page's main section into index.html mount points
+ * so code stays cleanly separated per page while preserving one-page scrolling.
+ */
+async function loadDistributedSections() {
+  const mounts = Array.from(document.querySelectorAll("[data-page-src]"));
+  if (!mounts.length) return;
+
+  const parser = new DOMParser();
+
+  await Promise.all(
+    mounts.map(async (mount) => {
+      const src = mount.dataset.pageSrc;
+      try {
+        const res = await fetch(src);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const html = await res.text();
+        const doc = parser.parseFromString(html, "text/html");
+        const section = doc.querySelector("main > section");
+        if (section) {
+          mount.replaceWith(document.importNode(section, true));
+        }
+      } catch {
+        const id = mount.dataset.sectionId || "";
+        mount.innerHTML = `<section id="${id}" class="section page-section"><div class="container"><p class="body-text">Open <a class="link-accent" href="${src}">${src}</a> directly or serve via XAMPP / Live Server to load this section inline.</p></div></section>`;
+      }
+    })
+  );
+}
 
 function initMobileMenu() {
   const toggleBtn = document.querySelector(".menu-toggle");

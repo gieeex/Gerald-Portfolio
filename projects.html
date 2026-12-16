@@ -2,12 +2,198 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Redirecting...</title>
-    <meta http-equiv="refresh" content="0; url=index.html#projects" />
-    <link rel="canonical" href="index.html#projects" />
-    <script>location.replace("index.html#projects");</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects — Gerald Salunga</title>
+    <meta
+      name="description"
+      content="Academic and personal projects by Gerald Salunga — Digital 201 File System, Redemption Threads, and GoErrands."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script src="assets/js/components.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
   </head>
-  <body style="background:#0a0a0a;color:#fff;font-family:sans-serif">
-    <p>Redirecting to <a href="index.html#projects" style="color:#d3e97a">index.html#projects</a></p>
+  <body data-page="projects">
+    <header id="site-header"></header>
+
+    <main>
+      <section id="projects" class="section page-section" data-filter-scope>
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-index">03</span>
+            <h2 class="display-lg">PROJECTS</h2>
+            <p class="body-text" style="max-width: 600px">
+              Academic systems, full-stack PHP/MySQL builds, e-commerce storefronts, and UI/UX concepts in Figma.
+            </p>
+          </div>
+
+          <div class="filter-bar reveal" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all">All Projects</button>
+            <button type="button" class="filter-btn" data-filter="web">Web &amp; Systems</button>
+            <button type="button" class="filter-btn" data-filter="figma">UI/UX &amp; Figma</button>
+            <button type="button" class="filter-btn" data-filter="branding">Graphic Design</button>
+          </div>
+
+          <div class="cards-grid-2">
+            <!-- Project 1: Digital 201 File System -->
+            <article class="project-card reveal" data-category="web">
+              <div class="project-thumb is-dark-thumb">
+                <div style="text-align: center; padding: 2rem">
+                  <span class="meta-mono" style="color: var(--accent)">Academic System &middot; PHP &amp; MySQL</span>
+                  <h3 class="display-md" style="margin-top: 0.6rem">DIGITAL 201 FILE SYSTEM</h3>
+                  <p class="body-text" style="margin-top: 0.5rem; font-size: 0.9rem">
+                    Faculty Portfolio &amp; Analytics Dashboard
+                  </p>
+                </div>
+                <span class="project-tag-overlay">Academic Project</span>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Digital 201 File System with Faculty Portfolio &amp; Analytics</h3>
+                <p class="body-text">
+                  Web-based system for managing employee records, faculty portfolios, digital documents, and dashboard analytics using PHP and MySQL.
+                </p>
+                <div class="project-meta-list">
+                  <div class="project-meta-row"><span>Type</span><span>Academic Capstone / System</span></div>
+                  <div class="project-meta-row"><span>Stack</span><span>PHP, MySQL, HTML, CSS, JavaScript</span></div>
+                </div>
+                <div class="project-actions">
+                  <button
+                    type="button"
+                    class="btn-pill btn-primary"
+                    data-project-modal
+                    data-title="Digital 201 File System with Faculty Portfolio and Analytics Dashboard"
+                    data-role="System Developer"
+                    data-year="2025–2026"
+                    data-stack="PHP, MySQL, HTML, CSS, JavaScript, XAMPP"
+                    data-summary="Worked on a web-based system for managing employee records and digital documents, contributing to employee profiles, faculty portfolios, document management, and dashboard analytics."
+                  >
+                    <span>Case Summary</span>
+                    <span class="btn-dot" aria-hidden="true"></span>
+                  </button>
+                  <a class="link-accent" href="#contact">Ask for Demo &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: Redemption Threads -->
+            <article class="project-card reveal" data-category="web figma">
+              <div class="project-thumb">
+                <img src="assets/images/project-redemption.svg" alt="Redemption Threads E-Commerce Website" />
+                <span class="project-tag-overlay">Web Development</span>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Redemption Threads</h3>
+                <p class="body-text">Apparel storefront featuring clean navigation (Home, T-Shirt, Pants, Cart, More Info) and streamlined product browsing cards.</p>
+                <div class="project-meta-list">
+                  <div class="project-meta-row"><span>Category</span><span>E-Commerce Web App</span></div>
+                  <div class="project-meta-row"><span>Stack</span><span>HTML, CSS, JavaScript, XAMPP</span></div>
+                </div>
+                <div class="project-actions">
+                  <button
+                    type="button"
+                    class="btn-pill btn-primary"
+                    data-project-modal
+                    data-title="Redemption Threads — Apparel Storefront"
+                    data-role="Front-End Developer"
+                    data-year="2025"
+                    data-stack="HTML5, CSS3, JavaScript, XAMPP"
+                    data-summary="Structured a responsive retail storefront with category filtering, cart controls, and high-contrast product cards."
+                  >
+                    <span>Case Summary</span>
+                    <span class="btn-dot" aria-hidden="true"></span>
+                  </button>
+                  <a class="link-accent" href="https://github.com/gieeex" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3: GoErrands -->
+            <article class="project-card reveal" data-category="figma branding">
+              <div class="project-thumb">
+                <img src="assets/images/project-goerrands.svg" alt="GoErrands Logo and UI Concept" />
+                <span class="project-tag-overlay">UI/UX &amp; Branding</span>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">GoErrands</h3>
+                <p class="body-text">Brand mark, visual identity, and mobile task-request UI designed in Figma for an on-demand delivery and errand running service.</p>
+                <div class="project-meta-list">
+                  <div class="project-meta-row"><span>Category</span><span>UI/UX &amp; Graphic Design</span></div>
+                  <div class="project-meta-row"><span>Tools</span><span>Figma, Brand Systems</span></div>
+                </div>
+                <div class="project-actions">
+                  <button
+                    type="button"
+                    class="btn-pill btn-primary"
+                    data-project-modal
+                    data-title="GoErrands — Brand & UI Concept"
+                    data-role="UI/UX & Brand Designer"
+                    data-year="2025"
+                    data-stack="Figma, Visual Identity, Interactive Prototyping"
+                    data-summary="Designed a custom scooter-clock emblem and mobile errand booking workflow emphasizing clarity and quick dispatch."
+                  >
+                    <span>Case Summary</span>
+                    <span class="btn-dot" aria-hidden="true"></span>
+                  </button>
+                  <a class="link-accent" href="#contact">Request Figma File &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4: Placeholder Slot -->
+            <article class="project-card reveal" data-category="branding figma">
+              <div class="project-thumb is-dark-thumb">
+                <div style="text-align: center; padding: 2rem">
+                  <span class="meta-mono" style="color: var(--accent)">Project Slot 04</span>
+                  <h3 class="display-md" style="margin-top: 0.5rem">GRAPHIC &amp; ANIMATION PACK</h3>
+                </div>
+                <span class="project-tag-overlay">Portfolio Slot</span>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Visual Identity, Canva &amp; ICT Animation Works</h3>
+                <p class="body-text">Reserved slot for your graphic design layouts, Canva campaigns, and photo/video editing showcase.</p>
+                <div class="project-meta-list">
+                  <div class="project-meta-row"><span>Status</span><span>Ready for Media</span></div>
+                  <div class="project-meta-row"><span>Tools</span><span>Canva, Figma, Photo/Video Editing</span></div>
+                </div>
+                <div class="project-actions">
+                  <a class="btn-pill btn-secondary" href="#contact">Collaborate With Me</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Project Case Summary Modal (for standalone projects.html view) -->
+    <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <span class="meta-mono" data-modal-year>2025</span>
+            <h3 id="modal-title" class="display-md" data-modal-title style="margin-top: 0.25rem">Project Title</h3>
+          </div>
+          <button type="button" class="btn-icon" data-modal-close aria-label="Close modal">&times;</button>
+        </div>
+        <p class="body-text" data-modal-summary style="margin-bottom: 1.25rem"></p>
+        <div class="project-meta-list" style="margin-bottom: 1.5rem">
+          <div class="project-meta-row"><span>Role</span><span data-modal-role></span></div>
+          <div class="project-meta-row"><span>Technologies</span><span data-modal-stack></span></div>
+        </div>
+        <div style="display: flex; justify-content: flex-end">
+          <button type="button" class="btn-pill btn-primary" data-modal-close>
+            <span>Close</span>
+            <span class="btn-dot" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <footer id="site-footer"></footer>
   </body>
 </html>

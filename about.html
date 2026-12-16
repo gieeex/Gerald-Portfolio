@@ -2,12 +2,83 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Redirecting...</title>
-    <meta http-equiv="refresh" content="0; url=index.html#about" />
-    <link rel="canonical" href="index.html#about" />
-    <script>location.replace("index.html#about");</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About — Gerald Salunga</title>
+    <meta
+      name="description"
+      content="About Gerald Salunga — BS Computer Science student at City College of Angeles, OJT applicant, front-end developer, and graphic designer."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script src="assets/js/components.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
   </head>
-  <body style="background:#0a0a0a;color:#fff;font-family:sans-serif">
-    <p>Redirecting to <a href="index.html#about" style="color:#d3e97a">index.html#about</a></p>
+  <body data-page="about">
+    <header id="site-header"></header>
+
+    <main>
+      <section id="about" class="section page-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-index">01</span>
+            <h2 class="display-lg">ABOUT ME</h2>
+          </div>
+
+          <div class="split-2 split-2-center">
+            <div class="hero-portrait-wrap reveal" style="aspect-ratio: 1 / 1">
+              <img
+                src="assets/images/prof.jpg"
+                alt="Gerald Salunga"
+                style="filter: grayscale(100%) contrast(1.06)"
+              />
+            </div>
+
+            <div class="reveal" style="display: flex; flex-direction: column; gap: 1.25rem">
+              <p class="lead-text">
+                Motivated and responsible fourth-year Bachelor of Science in Computer Science student at City College of Angeles, seeking an On-the-Job Training opportunity in IT Support or Technical Support.
+              </p>
+              <p class="body-text">
+                Familiar with web development, database management (PHP &amp; MySQL), and basic programming through academic coursework and system projects. I also bring an ICT Animation background from Systems Plus College Foundation and a strong eye for clean UI and graphic design.
+              </p>
+              <p class="body-text">
+                Balancing university studies with part-time Service Crew work at McDonald's (2023–2026) has sharpened my teamwork, communication, time management, and ability to troubleshoot under pressure. Outside of tech, I enjoy basketball, working out, and reading.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 0.5rem">
+                <a class="btn-pill btn-primary" href="#experience">
+                  <span>View Resume &amp; Timeline</span>
+                  <span class="btn-dot" aria-hidden="true"></span>
+                </a>
+                <a class="btn-pill btn-secondary" href="#contact">Get in Touch</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="cards-grid-3" style="margin-top: clamp(2.5rem, 5vw, 4rem)">
+            <article class="surface-card reveal">
+              <span class="meta-mono">01 / IT &amp; Systems</span>
+              <h3 style="font-size: 1.25rem; margin: 0.65rem 0 0.5rem">Technical Support &amp; Troubleshooting</h3>
+              <p class="body-text">Hands-on experience checking internet connectivity, resolving minor network issues, and supporting fast-paced operations.</p>
+            </article>
+            <article class="surface-card reveal">
+              <span class="meta-mono">02 / Full-Stack Basics</span>
+              <h3 style="font-size: 1.25rem; margin: 0.65rem 0 0.5rem">Web &amp; Database Systems</h3>
+              <p class="body-text">Building data-driven academic web systems using PHP, MySQL, HTML, CSS, Tailwind CSS, JavaScript, and XAMPP.</p>
+            </article>
+            <article class="surface-card reveal">
+              <span class="meta-mono">03 / Creative Edge</span>
+              <h3 style="font-size: 1.25rem; margin: 0.65rem 0 0.5rem">Design, Media &amp; Analytics</h3>
+              <p class="body-text">Combining Figma, Canva, and photo/video editing with foundational analytics in Google Colab and Microsoft Power BI.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
   </body>
 </html>
