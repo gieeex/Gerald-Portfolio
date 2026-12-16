@@ -518,6 +518,19 @@ ol {
   object-position: top center;
 }
 
+@media (min-width: 981px) {
+  .hero-section .split-2 {
+    align-items: stretch;
+  }
+
+  .hero-section .hero-portrait-wrap {
+    aspect-ratio: auto;
+    height: 0;
+    min-height: 100%;
+    width: 100%;
+  }
+}
+
 .portrait-badge {
   position: absolute;
   left: 1.25rem;
