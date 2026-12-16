@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#141414"/>
+  <rect x="40" y="40" width="720" height="420" rx="18" fill="#1C1C1C" stroke="#2F2F2F" stroke-width="2"/>
+  <rect x="82" y="88" width="180" height="28" rx="14" fill="#D3E97A" fill-opacity="0.16" stroke="#D3E97A" stroke-opacity="0.5"/>
+  <text x="172" y="107" text-anchor="middle" font-family="monospace" font-size="13" fill="#D3E97A">TEMPLATE SLOT</text>
+  <text x="82" y="185" font-family="Arial, sans-serif" font-weight="800" font-size="38" fill="#FFFFFF">NEXT CASE STUDY</text>
+  <text x="82" y="224" font-family="Arial, sans-serif" font-size="18" fill="#9E9E9E">Ready for your upcoming project screenshot, mockups, and links.</text>
+  <rect x="82" y="275" width="636" height="135" rx="12" fill="#111111" stroke="#2B2B2B" stroke-dasharray="8 8"/>
+  <text x="400" y="348" text-anchor="middle" font-family="monospace" font-size="15" fill="#777777">Drop your image in assets/images/ and update the card</text>
+</svg>

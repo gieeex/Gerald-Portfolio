@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#F5F5F3"/>
+  <rect x="44" y="44" width="552" height="312" rx="20" fill="#FFFFFF" stroke="#E5E5E0" stroke-width="2"/>
+  <circle cx="320" cy="158" r="56" fill="#0A0A0A"/>
+  <path d="M294 166C294 150 307 137 323 137H342V151H324C316 151 310 157 310 165V178H294V166Z" fill="#D3E97A"/>
+  <circle cx="298" cy="184" r="10" fill="#D3E97A"/>
+  <circle cx="344" cy="184" r="10" fill="#D3E97A"/>
+  <text x="320" y="258" text-anchor="middle" fill="#0A0A0A" font-family="sans-serif" font-weight="800" font-size="38" letter-spacing="3">GOERRANDS</text>
+  <text x="320" y="290" text-anchor="middle" fill="#555555" font-family="sans-serif" font-weight="500" font-size="15">On-Demand Errand &amp; Delivery Brand + UI Concept</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bwGrad" x1="0" y1="0" x2="600" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#222222"/>
+      <stop offset="100%" stop-color="#0B0B0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bwGrad)"/>
+  <circle cx="300" cy="215" r="76" fill="#181818" stroke="#525252" stroke-width="2"/>
+  <path d="M160 510C160 400 220 345 300 345C380 345 440 400 440 510V600H160V510Z" fill="#141414" stroke="#303030" stroke-width="2"/>
+  <text x="300" y="226" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="34" letter-spacing="4">GERALD</text>
+  <rect x="115" y="518" width="370" height="42" rx="21" fill="#0A0A0A" fill-opacity="0.85" stroke="#404040"/>
+  <text x="300" y="544" text-anchor="middle" fill="#B5B5B5" font-family="monospace" font-size="12.5">DROP YOUR ABOUT PHOTO: assets/images/about-portrait.jpg</text>
+</svg>

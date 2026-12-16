@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 690" fill="none">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="600" y2="690" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A2D16"/>
+      <stop offset="55%" stop-color="#29190D"/>
+      <stop offset="100%" stop-color="#111111"/>
+    </linearGradient>
+    <radialGradient id="rimGlow" cx="50%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#D3E97A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#D3E97A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="690" fill="url(#studioBg)"/>
+  <rect width="600" height="690" fill="url(#rimGlow)"/>
+  <circle cx="300" cy="235" r="78" fill="#181818" stroke="#D3E97A" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M165 555C165 445 225 385 300 385C375 385 435 445 435 555V690H165V555Z" fill="#151515" stroke="#2D2D2D" stroke-width="2"/>
+  <text x="300" y="246" text-anchor="middle" fill="#D3E97A" font-family="sans-serif" font-weight="700" font-size="38" letter-spacing="4">GS</text>
+  <rect x="130" y="590" width="340" height="44" rx="22" fill="#0A0A0A" fill-opacity="0.78" stroke="#D3E97A" stroke-opacity="0.35"/>
+  <text x="300" y="618" text-anchor="middle" fill="#C7C7C7" font-family="monospace" font-size="13">DROP YOUR HERO PHOTO: assets/images/hero-portrait.jpg</text>
+</svg>
